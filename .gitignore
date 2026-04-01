@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+storage/logs/
+*.log
+mig.log
+mig_err.log
+migrate_output.txt
+
+# Uploaded files
+storage/app/public/
+
+# OS
+.DS_Store
+Thumbs.db

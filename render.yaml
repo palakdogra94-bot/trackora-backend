@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: trackora-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: APP_ENV
+        value: production
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "3306"
+      - key: DB_DATABASE
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_TTL
+        value: "1440"
+      - key: JWT_REFRESH_TTL
+        value: "20160"
+      - key: STORAGE_PATH
+        value: ./storage/app/public
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "60"
